@@ -88,7 +88,7 @@ a:hover .external-arrow { transform: translate(1px,-1px); }
 .experience-role { color: #64625d; font-size: 12.5px; line-height: 20px; }
 .experience-date { grid-column: 4; justify-self: end; text-align: right; color: var(--muted); font-size: 12.5px; line-height: 22px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .experience-kind { display: block; margin-top: 1px; font-size: 11.5px; line-height: 18px; color: #aaa79e; }
-.experience-identity .external-arrow { margin-left: 2px; font-size: 9px; }
+.experience-identity .external-arrow, .project-name .external-arrow { margin-left: 2px; font-size: 9px; }
 .experience-summary { grid-column: 3; padding-right: 6px; color: var(--muted); font-size: 13px; line-height: 1.65; margin: 0; }
 .portfolio-project-row { position: relative; isolation: isolate; cursor: pointer; display: grid; grid-template-columns: 44px 152px minmax(0,1fr); align-items: start; gap: 4px 16px; padding: 18px 16px 18px 0; width: 100%; text-align: left; border-top: .5px solid var(--rule); }
 .project-icon-frame { display: flex; align-items: center; justify-content: center; position: relative; width: 44px; height: 44px; padding: 2px; border: .5px solid var(--rule); border-radius: 11px; box-shadow: 0 1px 2px #00000005; transition: transform 300ms var(--spring), box-shadow 150ms; overflow: visible; }

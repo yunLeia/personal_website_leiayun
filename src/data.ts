@@ -104,6 +104,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     name: 'myIndigo',
+    url: 'https://github.com/yunLeia/indigo-ai-agent',
     sub: 'Detects important environmental sounds and delivers real-time smartwatch alerts for deaf and hard-of-hearing users.',
     tags: ['Accessibility Tech', 'Gemini 2.5 Flash', 'Google ADK', 'Hackathon'],
     detailPath: '/work/indigo',
@@ -112,6 +113,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     name: 'CulinAI',
+    url: 'https://github.com/leiassyun/CulinAI',
     sub: 'Turns photos of your fridge or ingredients into personalized recipes, making it easier to cook with what you have.',
     tags: ['Multimodal AI', 'Food Waste Reduction', 'LLaVA', 'SDXL-Turbo'],
     detailPath: '/work/culinai',
