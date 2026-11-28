@@ -85,6 +85,15 @@ export const PROJECTS: ProjectItem[] = [
     closed: true,
   },
   {
+    name: 'SignalBridge',
+    url: 'https://lnkd.in/p/gEFDZYyD',
+    sub: 'Won 1st at a national case competition (BNP Paribas x NYU PMC) by fixing how bankers find the right expert for each client.',
+    tags: ['Product Competition'],
+    detailPath: '/work/signalbridge',
+    cover: '/images/signalbridge-icon.svg',
+    closed: true,
+  },
+  {
     name: 'Cabine',
     url: 'https://cabine-j7p.pages.dev',
     sub: 'An AI-powered Chrome extension that lets shoppers visualize new pieces with their own wardrobe before buying.',
