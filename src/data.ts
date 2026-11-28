@@ -124,7 +124,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     name: 'CulinAI',
-    url: 'https://github.com/leiassyun/CulinAI',
+    url: 'https://github.com/yunLeia/CulinAI',
     sub: 'Turns photos of your fridge or ingredients into personalized recipes, making it easier to cook with what you have.',
     tags: ['Multimodal AI', 'Food Waste Reduction', 'LLaVA', 'SDXL-Turbo'],
     detailPath: '/work/culinai',
