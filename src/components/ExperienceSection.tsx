@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { EXPERIENCE } from '../data';
 import { SectionHeader, ExternalArrow } from './HomeUI';
@@ -10,8 +11,8 @@ export default function ExperienceSection() {
         {EXPERIENCE.map((exp) => (
           <li className="experience-entry" key={exp.company}>
             <Link className="experience-row-link" to={exp.detailPath} aria-label={`Read about my work at ${exp.company}`} />
-            <span className="project-icon-frame" aria-hidden="true">
-              {exp.logo ? <img src={exp.logo} alt="" width="36" height="36" loading="lazy" decoding="async" /> : <span className="project-monogram">{exp.company[0]}</span>}
+            <span className="project-icon-frame" data-project={exp.company} style={exp.tile ? ({ '--tile': exp.tile } as CSSProperties) : undefined} aria-hidden="true">
+              {exp.logo ? <span className="project-icon-image"><img src={exp.logo} alt="" width="40" height="40" loading="lazy" decoding="async" /></span> : <span className="project-monogram">{exp.company[0]}</span>}
             </span>
             <div className="experience-identity">
               <h3>{exp.url ? <a className="company-link" href={exp.url} target="_blank" rel="noopener noreferrer" aria-label={`${exp.company} website (opens in a new tab)`}>{exp.company}<ExternalArrow /></a> : exp.company}</h3>

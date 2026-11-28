@@ -19,6 +19,8 @@ export interface ExperienceItem {
   company: string;
   url?: string;
   logo?: string;
+  // Background of the logo tile; matches the logo's own background so the smaller logo blends in.
+  tile?: string;
   role: string;
   date: string;
   subtitle?: string;
@@ -32,6 +34,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     detailPath: '/work/tiktok',
     url: 'https://lifeattiktok.com/',
     logo: '/images/tiktok-logo.png',
+    tile: '#000000',
     role: 'Client Solutions Manager Intern',
     date: 'May-Aug 2026',
     subtitle: 'Found bottlenecks in repetitive Sales workflows and built AI systems that saved time and drove better decisions',
@@ -41,6 +44,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     company: 'Planfit',
     url: 'https://planfit.ai/en',
     logo: '/images/planfit-logo.png',
+    tile: '#202127',
     role: 'Product Engineer Intern',
     date: 'Mar–Dec 2025',
     subtitle: 'Owned product problems end to end — from discovery through design, engineering, launch, and iteration',
@@ -50,6 +54,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: 'Parachute',
     logo: '/images/parachute-logo.jpeg',
+    tile: '#13144a',
     role: 'AI Engineer Intern',
     date: 'Mar–Jun 2024',
     subtitle: 'Built resume classification and RAG pipelines for an AI career coaching platform',
@@ -67,6 +72,8 @@ export interface ProjectItem {
   tags?: string[];
   detailPath: string;
   cover?: string;
+  // Background of the logo tile; matches the logo's own background so the smaller logo blends in.
+  tile?: string;
   // Animated image shown at the top of the detail page; falls back to cover.
   hero?: string;
   // Hidden from the homepage list and nav menu; the detail page still works by URL.
@@ -82,6 +89,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Builder Community'],
     detailPath: '/work/shipshape',
     cover: '/images/shipshape-icon-dark.png',
+    tile: '#1f2637',
     closed: true,
   },
   {
@@ -91,6 +99,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Product Competition'],
     detailPath: '/work/signalbridge',
     cover: '/images/signalbridge-icon.svg',
+    tile: '#ffffff',
     closed: true,
   },
   {
@@ -99,7 +108,8 @@ export const PROJECTS: ProjectItem[] = [
     sub: 'An AI-powered Chrome extension that lets shoppers visualize new pieces with their own wardrobe before buying.',
     tags: ['AI Virtual Styling', '0→1 Product', 'In Progress'],
     detailPath: '/work/cabine',
-    cover: '/images/cabine-thumbnail.png',
+    cover: '/images/cabine-mark.png',
+    tile: '#f4f5f8',
     hero: '/images/cabine-hero.webp',
   },
   {
@@ -109,6 +119,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Accessibility Tech', 'Gemini 2.5 Flash', 'Google ADK', 'Hackathon'],
     detailPath: '/work/indigo',
     cover: '/images/myindigo-watch-thumbnail.png',
+    tile: '#8d9096',
     hero: '/images/indigo-hero.webp',
   },
   {
@@ -117,7 +128,8 @@ export const PROJECTS: ProjectItem[] = [
     sub: 'Turns photos of your fridge or ingredients into personalized recipes, making it easier to cook with what you have.',
     tags: ['Multimodal AI', 'Food Waste Reduction', 'LLaVA', 'SDXL-Turbo'],
     detailPath: '/work/culinai',
-    cover: '/images/culinai-bowl-thumbnail.png',
+    cover: '/images/culinai-mark.png',
+    tile: '#fdf6ed',
     hero: '/images/culinai-hero.webp',
   },
 ];

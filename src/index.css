@@ -94,7 +94,7 @@ a:hover .external-arrow { transform: translate(1px,-1px); }
 .project-icon-frame { display: flex; align-items: center; justify-content: center; position: relative; width: 44px; height: 44px; padding: 2px; border: .5px solid var(--rule); border-radius: 11px; box-shadow: 0 1px 2px #00000005; transition: transform 300ms var(--spring), box-shadow 150ms; overflow: visible; }
 .project-icon-frame img { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; }
 .project-icon-image { display: flex; align-items: center; justify-content: center; flex: 0 0 40px; width: 40px; height: 40px; overflow: hidden; border-radius: 8px; }
-.project-icon-frame[data-project="CulinAI"] img { transform: scale(2); }
+.project-icon-frame:is([data-project="myIndigo"], [data-project="Parachute"], [data-project="TikTok"], [data-project="Planfit"]) img { transform: scale(1.3); }
 .project-monogram { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; background: #e6eadb; color: #526343; font-size: 25px; font-weight: 500; letter-spacing: -.08em; }
 .project-identity { display: flex; flex-direction: column; gap: 2px; }
 .project-name a { display: inline-flex; align-items: center; }
@@ -553,7 +553,9 @@ a:hover .external-arrow { transform: translate(1px,-1px); }
 .portfolio-project-row.is-closed:hover .project-description { color: var(--muted); }
 .portfolio-project-row.is-closed:hover .project-icon-frame::before { opacity: 0; transform: scale(.82); }
 
-/* ShipShape icon sits smaller inside a matching navy tile, so more of the background shows */
-.project-icon-frame[data-project="ShipShape"] { background: #1f2637; }
-.project-icon-frame[data-project="ShipShape"] .project-icon-image { width: 40px; height: 40px; flex-basis: 40px; background: #1f2637; }
-.project-icon-frame[data-project="ShipShape"] img { width: 30px; height: 30px; border-radius: 4px; }
+/* Every logo sits smaller inside a tile filled with its own background color (the ShipShape look) */
+.project-icon-frame { background: var(--tile, transparent); }
+.project-icon-frame .project-icon-image { background: var(--tile, transparent); }
+.project-icon-frame .project-icon-image img { width: 30px; height: 30px; border-radius: 4px; }
+/* Logos with a gradient background fade at the edges so no square seam shows on the tile */
+.project-icon-frame:is([data-project="Parachute"], [data-project="myIndigo"]) img { -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }

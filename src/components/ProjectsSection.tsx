@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { PROJECTS } from '../data';
 import { SectionHeader, ExternalArrow } from './HomeUI';
@@ -10,7 +11,7 @@ export default function ProjectsSection() {
         {PROJECTS.filter((proj) => !proj.hidden).map((proj, index) => (
           <li className={`portfolio-project-row${proj.closed ? ' is-closed' : ''}`} key={proj.name}>
             {!proj.closed && <Link className="experience-row-link" to={proj.detailPath} aria-label={`Read about ${proj.name}`} />}
-            <span className={`project-icon-frame project-icon-${index}`} data-project={proj.name} aria-hidden="true">
+            <span className={`project-icon-frame project-icon-${index}`} data-project={proj.name} style={proj.tile ? ({ '--tile': proj.tile } as CSSProperties) : undefined} aria-hidden="true">
               {proj.cover ? <span className="project-icon-image"><img src={proj.cover} alt="" width="40" height="40" loading="lazy" decoding="async" /></span> : <span className="project-monogram">{proj.name[0]}</span>}
             </span>
             <span className="project-identity">
