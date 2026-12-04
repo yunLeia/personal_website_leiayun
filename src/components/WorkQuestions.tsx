@@ -21,7 +21,7 @@ export default function WorkQuestions({ lead = 'I asked:', items }: { lead?: str
   const openIdRef = useRef<string | null>(null);
   const stopPin = useRef<(() => void) | null>(null);
   const ids = items.map((item) => item.id).join('|');
-  openIdRef.current = openId;
+  useEffect(() => { openIdRef.current = openId; }, [openId]);
 
   // Start scrolling right away and keep the row pinned near the top while panels expand and collapse around it.
   const pinRow = (id: string) => {
